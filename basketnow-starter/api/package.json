@@ -1,0 +1,10 @@
+{
+"name": "basketnow-api",
+"version": "1.0.0",
+"private": true,
+"description": "BasketNow REST API as one Azure Function (used by Azure Static Web Apps)",
+"main": "src/functions/*.js",
+"dependencies": {
+"@azure/functions": "^4.5.0"
+}
+}

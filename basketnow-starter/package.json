@@ -1,0 +1,25 @@
+{
+"name": "basketnow",
+"private": true,
+"version": "1.1.0",
+"type": "module",
+"description": "BasketNow - quick-commerce grocery web app built with React.",
+"scripts": {
+"dev": "vite",
+"build": "vite build",
+"preview": "vite preview",
+"build:api": "esbuild mock-server/server.js --bundle --platform=node --format=cjs --outfile=api/src/server.cjs"
+},
+"dependencies": {
+"axios": "^1.12.0",
+"react": "^19.2.0",
+"react-dom": "^19.2.0",
+"react-router-dom": "^7.9.0"
+},
+"devDependencies": {
+"@azure/static-web-apps-cli": "^2.0.0",
+"@vitejs/plugin-react": "^5.0.0",
+"esbuild": "^0.25.0",
+"vite": "^7.0.0"
+}
+}
